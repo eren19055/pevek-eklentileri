@@ -1,0 +1,29 @@
+{
+  "name": "Pêvek Eklentilerim",
+  "version": "2026.12.16",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "author": "eren19055",
+  "scrapers": [
+    {
+      "id": "dizikorea",
+      "name": "DiziKorea",
+      "description": "dizikorea3.com — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "eren19055",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizikorea.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}
