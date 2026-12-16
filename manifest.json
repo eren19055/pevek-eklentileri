@@ -5,27 +5,6 @@
   "author": "eren19055",
   "scrapers": [
     {
-      "id": "diziasya",
-      "name": "Diziasya",
-      "description": "diziasya.com — Pêvek ile üretildi",
-      "version": "12.0.9",
-      "author": "eren19055",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/diziasya.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "hdfilmcehennemi",
       "name": "Hdfilmcehennemi",
       "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
