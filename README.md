@@ -9,4 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (0)
+## Siteler (2)
+- Diziasya — https://diziasya.com
+- Hdfilmcehennemi — https://www.hdfilmcehennemi.nl
