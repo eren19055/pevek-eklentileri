@@ -1,25 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
-        "fileHash": "sha256-d9125b1d03f4a0eccd87c441eaee7d01df64344e441db61643108e5a05746ee3",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
-        "fileSize": 132749,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "eren19055"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 12009,
-        "internalName": "Diziasya",
-        "description": "Diziasya (diziasya.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Diziasya.cs3",
-        "name": "Diziasya"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
         "fileHash": "sha256-c1f84dbc5c14be98a18dd733da9860585bd8c1a03eb69d5b9b89ecfbca9bdcbc",
         "apiVersion": 1,
