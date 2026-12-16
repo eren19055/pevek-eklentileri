@@ -5,17 +5,39 @@
   "author": "eren19055",
   "scrapers": [
     {
-      "id": "dizikorea",
-      "name": "DiziKorea",
-      "description": "dizikorea3.com — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "id": "diziasya",
+      "name": "Diziasya",
+      "description": "diziasya.com — Pêvek ile üretildi",
+      "version": "12.0.9",
       "author": "eren19055",
       "supportedTypes": [
         "tv"
       ],
-      "filename": "providers/dizikorea.js",
+      "filename": "providers/diziasya.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "hdfilmcehennemi",
+      "name": "Hdfilmcehennemi",
+      "description": "hdfilmcehennemi.nl — Pêvek ile üretildi",
+      "version": "12.0.1",
+      "author": "eren19055",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdfilmcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
       "contentLanguage": [
         "tr"
       ],
