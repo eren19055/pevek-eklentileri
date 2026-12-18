@@ -1,12 +1,11 @@
 {
-  "builtAt": "2026-12-18T09:26:26.872Z",
+  "builtAt": "2026-12-18T09:44:54.949Z",
   "repo": "eren19055/pevek-eklentileri",
-  "sites": 2,
+  "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "Diziasya",
-    "DiziKorea"
+    "Diziasya"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "errors": []
 }

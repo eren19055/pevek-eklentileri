@@ -11,5 +11,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/eren19055/
 
 ## Siteler
 - **Diziasya** — https://diziasya.com
-- **DiziKorea** — https://dizikorea3.com
 
