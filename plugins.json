@@ -1,23 +1,42 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-c1f84dbc5c14be98a18dd733da9860585bd8c1a03eb69d5b9b89ecfbca9bdcbc",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
+        "fileHash": "sha256-c8c340086fec8b5ad7ac66f6a7a6c771c2ab5aeccb52bad90a1625e37b8210d3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
-        "fileSize": 132731,
+        "fileSize": 331349,
         "status": 1,
         "language": "tr",
         "authors": [
             "eren19055"
         ],
         "tvTypes": [
-            "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "Hdfilmcehennemi",
-        "description": "Hdfilmcehennemi (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Hdfilmcehennemi.cs3",
-        "name": "Hdfilmcehennemi"
+        "version": 28001,
+        "internalName": "Diziasya",
+        "description": "Diziasya (diziasya.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Diziasya.cs3",
+        "name": "Diziasya"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+        "fileHash": "sha256-3eb8d8848d78de7cdb2e9eb9afb6aaba357b497505a8e2f6693f8cea3de77d8b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
+        "fileSize": 331380,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "eren19055"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "DiziKorea",
+        "description": "DiziKorea (dizikorea3.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/DiziKorea.cs3",
+        "name": "DiziKorea"
     }
 ]
