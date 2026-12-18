@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
-        "fileHash": "sha256-c8c340086fec8b5ad7ac66f6a7a6c771c2ab5aeccb52bad90a1625e37b8210d3",
+        "fileHash": "sha256-6e97aa6fce980ce79631e1de4f46edab5ab553b309dbb2a7c3477882228363cc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
-        "fileSize": 331349,
+        "fileSize": 331348,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,30 +13,10 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "Diziasya",
         "description": "Diziasya (diziasya.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Diziasya.cs3",
         "name": "Diziasya"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
-        "fileHash": "sha256-3eb8d8848d78de7cdb2e9eb9afb6aaba357b497505a8e2f6693f8cea3de77d8b",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
-        "fileSize": 331380,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "eren19055"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 28001,
-        "internalName": "DiziKorea",
-        "description": "DiziKorea (dizikorea3.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/DiziKorea.cs3",
-        "name": "DiziKorea"
     }
 ]
