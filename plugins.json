@@ -1,10 +1,31 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
-        "fileHash": "sha256-6e97aa6fce980ce79631e1de4f46edab5ab553b309dbb2a7c3477882228363cc",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=128",
+        "fileHash": "sha256-22b8f123d434e2368521df685f73becd2cc70a882770564bb4959adf44447456",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
-        "fileSize": 331348,
+        "fileSize": 331284,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "eren19055"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "Asyawatch",
+        "description": "Asyawatch (asyawatch.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Asyawatch.cs3",
+        "name": "Asyawatch"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
+        "fileHash": "sha256-c8c340086fec8b5ad7ac66f6a7a6c771c2ab5aeccb52bad90a1625e37b8210d3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
+        "fileSize": 331349,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,7 +34,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 28002,
+        "version": 28001,
         "internalName": "Diziasya",
         "description": "Diziasya (diziasya.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Diziasya.cs3",
