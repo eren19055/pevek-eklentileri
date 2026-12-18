@@ -5,17 +5,18 @@
   "author": "eren19055",
   "scrapers": [
     {
-      "id": "diziasya",
-      "name": "Diziasya",
-      "description": "diziasya.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.2",
+      "id": "asyawatch",
+      "name": "Asyawatch",
+      "description": "asyawatch.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
       "author": "eren19055",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
-      "filename": "providers/diziasya.js",
+      "filename": "providers/asyawatch.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=128",
       "contentLanguage": [
         "tr"
       ],

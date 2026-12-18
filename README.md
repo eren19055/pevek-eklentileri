@@ -10,5 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/eren19055/peve
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **Diziasya** — https://diziasya.com
+- **Asyawatch** — https://asyawatch.com
 
