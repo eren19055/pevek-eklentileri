@@ -11,5 +11,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/eren19055/
 
 ## Siteler
 - **Asyawatch** — https://asyawatch.com
-- **Diziasya** — https://diziasya.com
 
