@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/takvim",
@@ -86,7 +86,7 @@
     "chainPage": null
   },
   "nuvio": {
-    "enabled": true
+    "enabled": false
   },
   "liveUrl": null,
   "m3u": null
