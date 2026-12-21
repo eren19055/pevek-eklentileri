@@ -22,10 +22,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
-        "fileHash": "sha256-c8c340086fec8b5ad7ac66f6a7a6c771c2ab5aeccb52bad90a1625e37b8210d3",
+        "fileHash": "sha256-484d1c4c3806de86ca70bece943c3b1306a402330be68c23d1cbb15506e9525b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/eren19055/pevek-eklentileri",
-        "fileSize": 331349,
+        "fileSize": 331346,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -34,7 +34,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 28001,
+        "version": 28002,
         "internalName": "Diziasya",
         "description": "Diziasya (diziasya.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/eren19055/pevek-eklentileri/builds/Diziasya.cs3",
