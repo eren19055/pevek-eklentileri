@@ -1,6 +1,6 @@
 {
   "name": "Pêvek Eklentilerim",
-  "version": "2026.12.18",
+  "version": "2026.12.21",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "eren19055",
   "scrapers": [
@@ -17,27 +17,6 @@
       "filename": "providers/asyawatch.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=asyawatch.com&sz=128",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "diziasya",
-      "name": "Diziasya",
-      "description": "diziasya.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.1",
-      "author": "eren19055",
-      "supportedTypes": [
-        "tv"
-      ],
-      "filename": "providers/diziasya.js",
-      "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=diziasya.com&sz=128",
       "contentLanguage": [
         "tr"
       ],
